@@ -1,0 +1,8 @@
+setup.sql
+README.md
+wrangler.jsonc
+.git/
+.github/
+.assetsignore
+*.zip
+*.pdf
