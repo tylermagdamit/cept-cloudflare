@@ -2,6 +2,6 @@
   "name": "cept",
   "compatibility_date": "2026-12-12",
   "assets": {
-    "directory": "./public"
+    "directory": "./"
   }
 }
