@@ -1,2 +1,4 @@
-// Leave empty for a fictional, browser-only demonstration. Set both to enable shared data.
-window.CEPT_CONFIG = { url: "", key: "" };
+window.CEPT_CONFIG = {
+  url: "https://njdzvlldlilhojlwnywr.supabase.co",
+  key: "sb_publishable_uX1_hY1vTerALNJZMCq4KQ_xL073WkR"
+};
